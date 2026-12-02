@@ -13,14 +13,14 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 
 | Project | Description | Folder |
 |---|---|---|
-| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | Gridrider: an isometric trail game for the Sega Master System | [`sega/master-system/sms-gridrider`](sega/master-system/sms-gridrider) |
-| [sms-pacman](https://github.com/DanielMerchan/sms-pacman) | My first Master System game, built with devkitSMS | [`sega/master-system/sms-pacman`](sega/master-system/sms-pacman) |
+| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | Gridrider: an isometric trail game for the Sega Master System | `sega/master-system/sms-gridrider` |
+| [sms-pacman](https://github.com/DanielMerchan/sms-pacman) | My first Master System game, built with devkitSMS | `sega/master-system/sms-pacman` |
 
 ### Saturn
 
 | Project | Description | Folder |
 |---|---|---|
-| [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Samples written while learning the Sega Graphics Library (SGL) | [`sega/saturn/saturn-sgl-tutorial`](sega/saturn/saturn-sgl-tutorial) |
+| [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Samples written while learning the Sega Graphics Library (SGL) | `sega/saturn/saturn-sgl-tutorial` |
 
 ## Nintendo
 
@@ -28,7 +28,7 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 
 | Project | Description | Folder |
 |---|---|---|
-| [nes-hello-world](https://github.com/DanielMerchan/nes-hello-world) | Hello-world project for an 8-bit NES game | [`nintendo/nes/nes-hello-world`](nintendo/nes/nes-hello-world) |
+| [nes-hello-world](https://github.com/DanielMerchan/nes-hello-world) | Hello-world project for an 8-bit NES game | `nintendo/nes/nes-hello-world` |
 
 ## Toolchains
 
