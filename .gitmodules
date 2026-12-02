@@ -1,0 +1,12 @@
+[submodule "sega/master-system/sms-gridrider"]
+	path = sega/master-system/sms-gridrider
+	url = https://github.com/DanielMerchan/sms-gridrider.git
+[submodule "sega/master-system/sms-pacman"]
+	path = sega/master-system/sms-pacman
+	url = https://github.com/DanielMerchan/sms-pacman.git
+[submodule "sega/saturn/saturn-sgl-tutorial"]
+	path = sega/saturn/saturn-sgl-tutorial
+	url = https://github.com/DanielMerchan/sega-saturn-sgl-tutorial.git
+[submodule "nintendo/nes/nes-hello-world"]
+	path = nintendo/nes/nes-hello-world
+	url = https://github.com/DanielMerchan/nes-hello-world.git
