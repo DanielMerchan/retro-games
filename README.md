@@ -37,6 +37,7 @@ Linked only, not included as submodules.
 | Console | Repository |
 |---|---|
 | Master System | [devkitSMS](https://github.com/DanielMerchan/devkitSMS) (fork): libraries and tools for C development with SDCC |
+| Master System | [sms-game-template](https://github.com/DanielMerchan/sms-game-template) (private): starter project that new Master System games are created from |
 | Saturn | [joengine workspace](https://github.com/DanielMerchan/sega-saturn-joengine-workspace) (fork): Jo Engine demos and tests |
 
 ## Conventions
@@ -53,6 +54,7 @@ Browse one console on GitHub with a topic filter, for example
 ### Adding a game
 
 1. Create the repository as `<prefix><game-name>` and add the console topics.
+   Master System games start from `sms-game-template`.
 2. Add it here and list it in the table above:
 
    ```sh
