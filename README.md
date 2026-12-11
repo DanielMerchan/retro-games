@@ -1,7 +1,7 @@
 # Retro games
 
 Index of my homebrew games and experiments for classic consoles, grouped by console.
-Each game lives in its own repository and is included here as a git submodule.
+Each game lives in its own repository; the public ones are included here as git submodules.
 
 ```sh
 git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
@@ -13,14 +13,15 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 
 | Project | Description | Folder |
 |---|---|---|
-| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | Gridrider: an isometric trail game for the Sega Master System | `sega/master-system/sms-gridrider` |
+| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | Gridrider: an isometric trail game. Cycles leave a trail behind them on a walled grid; an eight-level campaign on scrolling arenas and a two-player versus mode. A tribute to Zona 0 (Topo Soft, 1991), written from scratch | `sega/master-system/sms-gridrider` |
 | [sms-pacman](https://github.com/DanielMerchan/sms-pacman) | My first Master System game, built with devkitSMS | `sega/master-system/sms-pacman` |
 
 ### Saturn
 
 | Project | Description | Folder |
 |---|---|---|
-| [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Samples written while learning the Sega Graphics Library (SGL) | `sega/saturn/saturn-sgl-tutorial` |
+| [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Samples written while learning the Sega Graphics Library (SGL); builds on Windows and on macOS | `sega/saturn/saturn-sgl-tutorial` |
+| saturn-nightwreck | **Nightwreck**: an original car-combat racing game in C with SGL. Sixteen armed cars, four places to race (a city in the rain, a canyon at dusk, a frozen lake, a harbour), a crowd of pedestrians, damage by part, a championship. Built around the Saturn's two video chips and two processors; 30 frames a second on a real console. In development | private repository, not included here |
 
 ## Nintendo
 
@@ -52,6 +53,10 @@ Browse one console on GitHub with a topic filter, for example
 [`topic:sega-master-system`](https://github.com/DanielMerchan?tab=repositories&q=topic%3Asega-master-system).
 
 ### Adding a game
+
+A private repository is listed in its console's table without a link or a
+submodule: a clone of this index must work for everyone.
+
 
 1. Create the repository as `<prefix><game-name>` and add the console topics.
    Master System games start from `sms-game-template`.
