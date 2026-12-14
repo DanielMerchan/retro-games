@@ -3,6 +3,8 @@
 Index of my homebrew games and experiments for classic consoles, grouped by console.
 Each game lives in its own repository; the public ones are included here as git submodules.
 
+The finished games are published as **RetroCodeCats**: downloads on [itch.io](https://retrocodecats.itch.io/), videos on [YouTube](https://www.youtube.com/@retrocodecats), the development diary on [Instagram](https://www.instagram.com/retrocodecats/), and every other link at [RetroCats Universe](https://linktr.ee/retrocatsuniverse).
+
 ```sh
 git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 ```
@@ -21,7 +23,7 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 | Project | Description | Folder |
 |---|---|---|
 | [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Samples written while learning the Sega Graphics Library (SGL); builds on Windows and on macOS | `sega/saturn/saturn-sgl-tutorial` |
-| saturn-nightwreck | **Nightwreck**: an original car-combat racing game in C with SGL. Sixteen armed cars, four places to race (a city in the rain, a canyon at dusk, a frozen lake, a harbour), a crowd of pedestrians, damage by part, a championship. Built around the Saturn's two video chips and two processors; 30 frames a second on a real console. In development | private repository, not included here |
+| saturn-nightwreck | **Nightwreck**: an original car-combat racing game in C with SGL. Twenty armed cars, eight places to race by night and by day (a city in the rain, a canyon, a frozen lake, a harbour, a volcano, a desert highway, a scrapyard, a swamp), a stadium for derbies, a crowd of pedestrians, damage by part, a championship. Built around the Saturn's two video chips and two processors; 30 frames a second on a real console. In development; the disc image will be on [itch.io](https://retrocodecats.itch.io/) | private repository, not included here |
 
 ## Nintendo
 
