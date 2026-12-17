@@ -15,7 +15,7 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 
 | Project | Description | Folder |
 |---|---|---|
-| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | **Gridrider**: an isometric trail game in C with devkitSMS. Riders leave a trail behind them on a walled grid: an eight-level campaign on scrolling arenas against five kinds of rival, and versus for two players or against the CPU. A tribute to Zona 0 (Topo Soft, 1991), written from scratch. The ROM will be on [itch.io](https://retrocodecats.itch.io/) | `sega/master-system/sms-gridrider` |
+| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | **Gridrider**: an isometric trail game in C with devkitSMS. Riders leave a trail behind them on a walled grid: a twelve-level campaign on scrolling arenas against five kinds of rival, and versus for two players or against the CPU. Version 1.0. The ROM: [itch.io](https://retrocodecats.itch.io/) | `sega/master-system/sms-gridrider` |
 | [sms-pacman](https://github.com/DanielMerchan/sms-pacman) | My first Master System game, built with devkitSMS | `sega/master-system/sms-pacman` |
 
 ### Saturn
