@@ -15,7 +15,7 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 
 | Project | Description | Folder |
 |---|---|---|
-| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | **Gridrider**: an isometric trail game in C with devkitSMS. Riders leave a trail behind them on a walled grid: a twelve-level campaign on scrolling arenas against five kinds of rival, and versus for two players or against the CPU. Version 1.0 is out: [itch.io](https://retrocodecats.itch.io/gridrider), [download](https://github.com/DanielMerchan/sms-gridrider/releases/latest), [trailer](https://www.youtube.com/watch?v=5GurpgH-n3M) | `sega/master-system/sms-gridrider` |
+| [sms-gridrider](https://github.com/DanielMerchan/sms-gridrider) | **Gridrider**: an isometric trail game in C with devkitSMS. Riders leave a trail behind them on a walled grid: a twelve-level campaign on scrolling arenas against five kinds of rival, and versus for two players or against the CPU; tested on a real Master System. Version 1.0 is out: [itch.io](https://retrocodecats.itch.io/gridrider), [download](https://github.com/DanielMerchan/sms-gridrider/releases/latest), [trailer](https://www.youtube.com/watch?v=5GurpgH-n3M) | `sega/master-system/sms-gridrider` |
 | [sms-pacman](https://github.com/DanielMerchan/sms-pacman) | My first Master System game, built with devkitSMS | `sega/master-system/sms-pacman` |
 
 ### Saturn
