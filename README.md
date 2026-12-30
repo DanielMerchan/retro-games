@@ -24,6 +24,7 @@ git clone --recurse-submodules https://github.com/DanielMerchan/retro-games.git
 |---|---|---|
 | [saturn-sgl-tutorial](https://github.com/DanielMerchan/sega-saturn-sgl-tutorial) | Samples written while learning the Sega Graphics Library (SGL); builds on Windows and on macOS | `sega/saturn/saturn-sgl-tutorial` |
 | saturn-nightwreck | **Nightwreck**: an original car-combat racing game in C with SGL. Twenty armed cars, eight places to race by night and by day (a city in the rain, a canyon, a frozen lake, a harbour, a volcano, a desert highway, a scrapyard, a swamp), a stadium for derbies, a crowd of pedestrians, damage by part, a championship. Built around the Saturn's two video chips and two processors; 30 frames a second on a real console. In development; the disc image will be on [itch.io](https://retrocodecats.itch.io/) | private repository, not included here |
+| saturn-dead-frequency | **Dead Frequency**: an original psychological survival-horror game by RetroCodeCats, in C with SGL. Hilversum, November 1997: a night-shift technician at an isolated television station receives a transmission showing his own control room. Fixed cinematic cameras, pre-rendered rooms, a real-time textured character. In pre-production: hardware experiments and a first grey-box room | private repository, not included here |
 
 ## Nintendo
 
